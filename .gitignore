@@ -1,0 +1,30 @@
+# Secrets & local machine config — never commit
+.secrets.json
+**/.secrets.json
+config.json
+skills/*/config.json
+.env
+.env.*
+
+# Generated output (models, gcode, previews, slices)
+output/
+**/output/
+*.stl
+*.3mf
+*.gcode
+*.gcode.3mf
+*.obj
+*.glb
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
